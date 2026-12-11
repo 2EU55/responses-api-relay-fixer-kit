@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#16233b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="48" width="1104" height="534" rx="20" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <rect x="48" y="48" width="1104" height="10" rx="5" fill="url(#accent)"/>
+  <text x="88" y="122" fill="#38bdf8" font-family="system-ui,Segoe UI,sans-serif" font-size="22" font-weight="700">JVLANG AI TELEMETRY · 2026-12-11 LIVE AUDIT</text>
+  <text x="88" y="182" fill="#f8fafc" font-family="system-ui,Segoe UI,sans-serif" font-size="42" font-weight="800">/v1/responses 400/404 Fixer &amp; Thinking Signature Audit</text>
+  <text x="88" y="228" fill="#94a3b8" font-family="system-ui,Segoe UI,sans-serif" font-size="24">Vercel AI SDK · LangGraph · PydanticAI · Immersive Translate · Raycast · Obsidian · Bob</text>
+  <g transform="translate(88,272)">
+    <rect width="310" height="165" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="24" y="46" fill="#94a3b8" font-size="20" font-family="system-ui,sans-serif">Monitored Relays</text>
+    <text x="24" y="110" fill="#f8fafc" font-size="52" font-weight="800" font-family="system-ui,sans-serif">775</text>
+    <text x="24" y="144" fill="#38bdf8" font-size="18" font-family="system-ui,sans-serif">360 Online (46.5%) · 413 Down &gt;=3d</text>
+  </g>
+  <g transform="translate(426,272)">
+    <rect width="310" height="165" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="24" y="46" fill="#94a3b8" font-size="20" font-family="system-ui,sans-serif">/v1/responses Failure</text>
+    <text x="24" y="110" fill="#fbbf24" font-size="52" font-weight="800" font-family="system-ui,sans-serif">~80%</text>
+    <text x="24" y="144" fill="#fde68a" font-size="18" font-family="system-ui,sans-serif">New-API needs /v1/chat/completions</text>
+  </g>
+  <g transform="translate(764,272)">
+    <rect width="348" height="165" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+    <text x="24" y="46" fill="#94a3b8" font-size="20" font-family="system-ui,sans-serif">EEA PT/EE/LV/LT VAT+FX</text>
+    <text x="24" y="110" fill="#34d399" font-size="48" font-weight="800" font-family="system-ui,sans-serif">+24%~26%</text>
+    <text x="24" y="144" fill="#a7f3d0" font-size="18" font-family="system-ui,sans-serif">PT 23% · EE 22% · LV/LT 21% VAT</text>
+  </g>
+  <text x="88" y="516" fill="#e2e8f0" font-family="system-ui,Segoe UI,sans-serif" font-size="22" font-weight="600">Verify live green uptime before topping up: https://jvlangai.com/alive</text>
+  <text x="88" y="550" fill="#64748b" font-family="monospace" font-size="18">brew tap 2EU55/tap &amp;&amp; brew install jvlang-relay · scoop bucket add 2eu55 https://github.com/2EU55/scoop-bucket</text>
+</svg>

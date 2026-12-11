@@ -1,0 +1,31 @@
+{
+  "name": "@2eu55/responses-api-relay-fixer-kit",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-dependency local fixer & audit CLI for Vercel AI SDK / LangGraph / PydanticAI /v1/responses 400/404 relay errors, Claude Thinking signature verification, and Immersive Translate / Raycast / Obsidian / Bob endpoint configs.",
+  "bin": {
+    "jvlang-relay-fixer": "./scripts/responses-relay-audit.mjs"
+  },
+  "scripts": {
+    "audit:summary": "node scripts/responses-relay-audit.mjs summary",
+    "audit:patch": "node scripts/responses-relay-audit.mjs patch --framework vercel-ai-sdk",
+    "audit:signature": "node scripts/responses-relay-audit.mjs signature --base-url https://api.example.com",
+    "audit:desktop": "node scripts/responses-relay-audit.mjs desktop --client immersive-translate"
+  },
+  "keywords": [
+    "vercel-ai-sdk",
+    "langgraph",
+    "pydantic-ai",
+    "openai-responses-api",
+    "claude-thinking",
+    "llm-relay",
+    "immersive-translate",
+    "raycast",
+    "obsidian-copilot"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/2EU55/responses-api-relay-fixer-kit"
+  }
+}
